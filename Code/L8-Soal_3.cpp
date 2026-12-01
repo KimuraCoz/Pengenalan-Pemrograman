@@ -5,7 +5,7 @@ int hitungminimum(int min, int nilai) { if (nilai < min) { return nilai; }
     return min; }
 int hitungmaksimum(int maks, int nilai) { if (nilai > maks) { return nilai; }
     return maks; }
-float hitungratarata(int total, int n) { return (float) total / n; }
+float hitungratarata(int total, int n) { return static_cast<float>(total) / n; }
 int main() {
     int jumlahtransaksi;
     cout << "Masukkan jumlah transaksi: "; cin >> jumlahtransaksi;
