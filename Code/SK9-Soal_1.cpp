@@ -2,7 +2,7 @@
 #include <iomanip>
 using namespace std;
 
-int mahasiswa, nilai[10], total, tertinggi = 0, terendah = 0, i, lulus = 0, tidaklulus = 0;
+int mahasiswa, nilai[10], total, tertinggi = 0, terendah = 100, i, lulus = 0, tidaklulus = 0;
 double ratarata = 0;
 
 int main()
@@ -14,12 +14,13 @@ int main()
     {
         cout << "Nilai Mahasiswa ke-" << i + 1 << " : ";
         cin >> nilai[i];
+        total += nilai[i];
 
         if (nilai[i] > tertinggi)
         {
             tertinggi = nilai[i];
         }
-        if (nilai[i] < terendah)
+        else
         {
             terendah = nilai[i];
         }
@@ -27,15 +28,13 @@ int main()
         if (nilai[i] >= 60)
         {
             lulus++;
-        } else {
+        }
+        else
+        {
             tidaklulus++;
         }
     }
-
-    tertinggi = nilai[i];
-    terendah = nilai[i];
-    ratarata = nilai[i] / mahasiswa;
-    total = nilai[i+i];
+    ratarata = (double)total / mahasiswa;
 
     cout << endl;
     cout << fixed << setprecision(2);
