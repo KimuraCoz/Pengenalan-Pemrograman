@@ -8,7 +8,6 @@ int main()
     int totalcabang[3];
     int totalminggu[4];
     int totalseluruh, terbesar, cabangterbesar, i, j;
-    double rata[3];
 
     totalseluruh = 0;
 
@@ -46,11 +45,6 @@ int main()
         }
     }
 
-    for (i = 0; i < 3; i++)
-    {
-        rata[i] = static_cast<double>(totalcabang[i]) / 4;
-    }
-
     cout << endl;
     cout << "=======================================================" << endl;
     cout << "              REKAP PENJUALAN CABANG" << endl;
@@ -81,14 +75,6 @@ int main()
     for (i = 0; i < 3; i++)
     {
         cout << "Total Cabang " << i + 1 << " : " << totalcabang[i] << endl;
-    }
-
-    cout << endl;
-    cout << fixed << setprecision(2);
-
-    for (i = 0; i < 3; i++)
-    {
-        cout << "Rata-rata Cabang " << i + 1 << " : " << rata[i] << endl;
     }
 
     cout << endl;
