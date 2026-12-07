@@ -3,8 +3,7 @@
 using namespace std;
 int main() {
     int suhu[4][5], total[4];
-    int tertinggi, terendah, kotatertinggi, i, j;
-    double rata[4];
+    int tertinggi, terendah, kotatertinggi, i, j; double rata[4];
     for (i = 0; i < 4; i++) { total[i] = 0; }
     for (i = 0; i < 4; i++) {
         for (j = 0; j < 5; j++) {
@@ -25,8 +24,7 @@ int main() {
     for (i = 0; i < 4; i++) {
         cout << "Kota " << i + 1 << " : ";
         for (j = 0; j < 5; j++) { cout << suhu[i][j] << " "; } cout << endl; }
-    cout << endl;
-    cout << fixed << setprecision(2);
+    cout << endl; cout << fixed << setprecision(2);
     for (i = 0; i < 4; i++) {
         cout << "Rata-rata Suhu Kota " << i + 1 << " : " << rata[i] << endl; }
     cout << endl;
