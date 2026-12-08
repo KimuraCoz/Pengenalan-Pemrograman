@@ -10,9 +10,9 @@ int main() {
     double rata[4];
     for (i = 0; i < 4; i++) { jumlahlebihdua[i] = 0; }
     for (i = 0; i < 4; i++) {
+        cout << "Gol Tim " << i + 1 << endl;
         for (j = 0; j < 3; j++) {
-            cout << "Gol Tim " << i + 1 << " Pertandingan " << j + 1 << " : ";
-            cin >> gol[i][j];
+            cout << "Pertandingan " << j + 1 << " : "; cin >> gol[i][j];
             if (gol[i][j] > 2) { jumlahlebihdua[i]++; } } }
     for (i = 0; i < 4; i++) {
         totalgol[i] = hitungtotalgol(gol, i);
