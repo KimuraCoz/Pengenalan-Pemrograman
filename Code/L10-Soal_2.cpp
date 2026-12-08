@@ -8,9 +8,10 @@ int main() {
     int stok[3][5], totalbarang[5], totalgudang[3], gudangterbanyak, i, j;
     for (j = 0; j < 5; j++) { totalbarang[j] = 0; }
     for (i = 0; i < 3; i++) {
+        cout << "Stok Barang " << j + 1 << endl;
         for (j = 0; j < 5; j++) {
-            cout << "Stok Barang " << j + 1 << " di Gudang " << i + 1 << " : ";
-            cin >> stok[i][j]; totalbarang[j] += stok[i][j]; } }
+            cout << "di Gudang " << i + 1 << " : "; cin >> stok[i][j]; 
+            totalbarang[j] += stok[i][j]; } }
     for (i = 0; i < 3; i++) { totalgudang[i] = hitungtotalgudang(stok, i); }
     gudangterbanyak = 1;
     for (i = 1; i < 3; i++) {
