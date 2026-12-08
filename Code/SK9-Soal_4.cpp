@@ -21,8 +21,7 @@ void tampilhasil(int jumlah) {
     cout << "==================================================" << endl;
     cout << "No  Tugas  UTS  UAS  Nilai Akhir  Grade  Status" << endl;
     cout << "==================================================" << endl;
-    cout << fixed << setprecision(2);
-    for (i = 0; i < jumlah; i++) {
+    for (i = 0; i < jumlah; i++) { cout << fixed << setprecision(2);
         cout << left << setw(4) << i + 1 << right;
         cout << setw(5) << tugas[i];
         cout << setw(5) << uts[i];
