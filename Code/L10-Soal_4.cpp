@@ -12,11 +12,11 @@ int hitungkursi(int data[][6], int status) {
         for (j = 0; j < 6; j++) {
             if (data[i][j] == status) { jumlah++; } } }  return jumlah; }
 int main() {
-    int kursi[5][6] = {{1, 0, 0, 1, 0, 0},
-                       {0, 1, 0, 0, 0, 1},
-                       {0, 0, 0, 0, 1, 0},
-                       {1, 0, 1, 0, 0, 0},
-                       {0, 0, 0, 1, 0, 1}};
+    int kursi[5][6] = {{0, 0, 0, 0, 0, 0},
+                       {0, 0, 0, 0, 0, 0},
+                       {0, 0, 0, 0, 0, 0},
+                       {0, 0, 0, 0, 0, 0},
+                       {0, 0, 0, 0, 0, 0}};
     int baris, kolom;
     cout << "Denah Kursi (0 = kosong, 1 = terisi)" << endl;
     tampildenah(kursi);
