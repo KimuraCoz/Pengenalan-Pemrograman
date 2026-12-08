@@ -11,9 +11,9 @@ int main(){
     for (i = 0; i < 5; i++) { totalhari[i] = 0; }
     for (j = 0; j < 3; j++) { totalwaktu[j] = 0; }
     for (i = 0; i < 5; i++) {
+        cout << "Pengunjung hari " << namahari[i] << endl;
         for (j = 0; j < 3; j++) {
-            cout << "Pengunjung hari " << namahari[i] << " waktu " << namawaktu[j] << " : ";
-            cin >> pengunjung[i][j];
+            cout << "waktu " << namawaktu[j] << " : "; cin >> pengunjung[i][j];
             totalhari[i] += pengunjung[i][j]; totalwaktu[j] += pengunjung[i][j];
             totalseluruh += pengunjung[i][j]; } }
     rata = static_cast<double>(totalseluruh) / 5; waktuterramai = 0;
