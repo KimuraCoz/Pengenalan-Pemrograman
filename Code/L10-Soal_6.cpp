@@ -42,8 +42,9 @@ int main() {
     string namaproduk[4] = {"Produk 1", "Produk 2", "Produk 3", "Produk 4"};
     string namabulan[6] = {"Januari", "Februari", "Maret", "April", "Mei", "Juni"};
     for (i = 0; i < 4; i++) {
+        cout << "Produksi " << namaproduk[i] << endl;
         for (j = 0; j < 6; j++) {
-            cout << "Produksi " << namaproduk[i] << " bulan " << namabulan[j] << " : ";
+            cout << "bulan " << namabulan[j] << " : ";
             cin >> produksi[i][j]; } }
     do { cout << endl;
         cout << "Menu Data Produksi" << endl;
