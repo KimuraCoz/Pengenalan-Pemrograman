@@ -6,9 +6,10 @@ int main() {
     int tertinggi, terendah, kotatertinggi, i, j; double rata[4];
     for (i = 0; i < 4; i++) { total[i] = 0; }
     for (i = 0; i < 4; i++) {
+        cout << "Suhu Kota " << i + 1 << endl; 
         for (j = 0; j < 5; j++) {
-            cout << "Suhu Kota " << i + 1 << " Hari " << j + 1 << " : ";
-            cin >> suhu[i][j]; total[i] += suhu[i][j]; } }
+            cout << "Hari " << j + 1 << " : "; cin >> suhu[i][j]; 
+            total[i] += suhu[i][j]; } }
     tertinggi = suhu[0][0]; terendah = suhu[0][0];
     for (i = 0; i < 4; i++) {
         for (j = 0; j < 5; j++) {
